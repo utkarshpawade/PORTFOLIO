@@ -68,7 +68,7 @@ const projects: Project[] = [
       "WebContainers",
       "CodeMirror 6",
     ],
-    code: "https://github.com/utkarshpawade/IDEce",
+    code: "https://github.com/utkarshpawade/CloudAIIDE",
     demo: "",
     demoLabel: "Live demo",
   },
